@@ -113,7 +113,7 @@ jobs:
           if [ -n "$unformatted" ]; then echo "Fora do gofmt:"; echo "$unformatted"; exit 1; fi
 
       - name: golangci-lint
-        uses: golangci/golangci-lint-action@v9
+        uses: golangci/golangci-lint-action@v10
         with:
           version: v2.14.0
           # Compila com o Go do go.mod, para o lint entender a mesma versão da linguagem.
